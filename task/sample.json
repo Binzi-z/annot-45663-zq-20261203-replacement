@@ -1,0 +1,38 @@
+{
+  "deposits": [
+    {
+      "id": "d1",
+      "amountCents": 500
+    }
+  ],
+  "leases": [
+    {
+      "id": "l1",
+      "booth": "B",
+      "startDay": 1,
+      "endDay": 4
+    }
+  ],
+  "adjustments": [
+    {
+      "lease": "l1",
+      "effectiveDay": 2,
+      "amountCents": 40
+    }
+  ],
+  "revision": {
+    "moves": [
+      {
+        "deposit": "d1",
+        "cents": 50,
+        "to": "book-b"
+      }
+    ],
+    "lockedRefunds": [
+      {
+        "deposit": "d1",
+        "cents": 20
+      }
+    ]
+  }
+}
